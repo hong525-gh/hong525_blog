@@ -15,6 +15,7 @@ _做对的事情，把事情做对；不做错的事情，知错即止。_
 
 ## 最近更新
 
+- [广播-2026-12-06-01](https://hong525-gh.github.io/hong525_blog/2026/12/06/广播-2026-12-06-01.html) -- 2026-12-06
 - [广播-2026-12-05-01](https://hong525-gh.github.io/hong525_blog/2026/12/05/广播-2026-12-05-01.html) -- 2026-12-05
 - [广播-2026-12-04-01](https://hong525-gh.github.io/hong525_blog/2026/12/04/广播-2026-12-04-01.html) -- 2026-12-04
 - [广播-2026-12-01-01](https://hong525-gh.github.io/hong525_blog/2026/12/01/广播-2026-12-01-01.html) -- 2026-12-01
@@ -24,7 +25,6 @@ _做对的事情，把事情做对；不做错的事情，知错即止。_
 - [万物皆可 DIY](https://hong525-gh.github.io/hong525_blog/2026/11/01/万物皆可-DIY.html) -- 2026-11-01
 - [广播-2026-10-30-01](https://hong525-gh.github.io/hong525_blog/2026/10/30/广播-2026-10-30-01.html) -- 2026-10-30
 - [学而](https://hong525-gh.github.io/hong525_blog/2026/10/30/学而.html) -- 2026-10-30
-- [小酒杯饮酒](https://hong525-gh.github.io/hong525_blog/2026/10/19/drinking-from-a-samll-cup.html) -- 2026-10-19
 
 ## 链接
 
