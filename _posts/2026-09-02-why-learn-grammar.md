@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 学习一门语言时，为什么要学语法？
+title: "Why Study Grammar When Learning a Language?"
 date: 2026-09-02 20:24 +0800
 ---
 

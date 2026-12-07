@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 推荐一套日语教材：「はじめての日本語能力試験」系列教材
+title: "A Japanese Textbook Series I Recommend: はじめての日本語能力試験"
 date: 2026-09-16 20:12 +0800
 ---
 给自学日语或者备考 JLPT 的朋友推荐一套日语教材：「[はじめての日本語能力試験](https://ask-books.com/book-details/?slug=9784866393124)」系列教材。这套书有这么几个特点：

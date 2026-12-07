@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 一点想法
+title: "A Few Thoughts"
 date: 2026-06-04 19:09 +0800
 ---
 

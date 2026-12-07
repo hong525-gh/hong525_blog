@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 好设计需要花心思
+title: "Good Design Takes Thought"
 date: 2026-06-18 10:27 +0800
 ---
 

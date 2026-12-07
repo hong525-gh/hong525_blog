@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 为什么使用 Anki 来学习日语
+title: "Why I Use Anki to Learn Japanese"
 date: 2026-09-03 20:01 +0800
 ---
 在学习日语的时候，我需要一种工具能够满足以下需求：

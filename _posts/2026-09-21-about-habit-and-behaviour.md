@@ -1,6 +1,6 @@
 ---
 layout: post 
-title: 怎么样改变习惯
+title: "How to Change a Habit"
 date: 2026-09-21 22:00:00 +0800 
 --- 
 
