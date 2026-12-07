@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 学习一门语言时，最容易导致失败的原因是什么
+title: "The Most Common Cause of Language Learning Failure"
 date: 2026-08-27 20:55 +0800
 ---
 

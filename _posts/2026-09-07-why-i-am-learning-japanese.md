@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 我为什么要学习日语
+title: "Why I'm Learning Japanese"
 date: 2026-09-04 17:51:00 +0800
 ---
 

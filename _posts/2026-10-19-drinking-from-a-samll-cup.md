@@ -1,5 +1,5 @@
 ---
-title: 小酒杯饮酒
+title: "Drinking from a Small Cup"
 date: 2026-10-19 19:50 +0800
 layout: post
 ---

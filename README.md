@@ -10,21 +10,21 @@ _做对的事情，把事情做对；不做错的事情，知错即止。_
 
 ## 置顶
 
-- [关于这个博客](https://hong525-gh.github.io/hong525_blog/pin/2026/06/11/about-blog.html) -- 2026-06-12
+- [About This Blog](https://hong525-gh.github.io/hong525_blog/pin/2026/06/11/about-blog.html) -- 2026-06-12
 - [WHO I AM](https://hong525-gh.github.io/hong525_blog/pin/2026/04/19/who-i-am.html) -- 2026-04-19
 
 ## 最近更新
 
-- [广播-2026-12-07-01](https://hong525-gh.github.io/hong525_blog/2026/12/07/广播-2026-12-07-01.html) -- 2026-12-07
-- [广播-2026-12-06-02](https://hong525-gh.github.io/hong525_blog/2026/12/06/广播-2026-12-06-02.html) -- 2026-12-06
-- [广播-2026-12-06-01](https://hong525-gh.github.io/hong525_blog/2026/12/06/广播-2026-12-06-01.html) -- 2026-12-06
-- [广播-2026-12-05-01](https://hong525-gh.github.io/hong525_blog/2026/12/05/广播-2026-12-05-01.html) -- 2026-12-05
-- [广播-2026-12-04-01](https://hong525-gh.github.io/hong525_blog/2026/12/04/广播-2026-12-04-01.html) -- 2026-12-04
-- [广播-2026-12-01-01](https://hong525-gh.github.io/hong525_blog/2026/12/01/广播-2026-12-01-01.html) -- 2026-12-01
-- [学习语言和语言考试的关系是什么？](https://hong525-gh.github.io/hong525_blog/2026/11/28/学习语言和语言考试的关系是什么？.html) -- 2026-11-28
-- [“吃得苦中苦，方为人上人”这句话错在哪里？（续）](https://hong525-gh.github.io/hong525_blog/2026/11/22/“吃得苦中苦，方为人上人”这句话错在哪里？（续）.html) -- 2026-11-22
-- [“吃得苦中苦，方为人上人”这句话错在哪里？](https://hong525-gh.github.io/hong525_blog/2026/11/21/“吃得苦中苦，方为人上人”这句话错在哪里？.html) -- 2026-11-21
-- [万物皆可 DIY](https://hong525-gh.github.io/hong525_blog/2026/11/01/万物皆可-DIY.html) -- 2026-11-01
+- [Broadcast-2026-12-07-01](https://hong525-gh.github.io/hong525_blog/2026/12/07/broadcast-2026-12-07-01.html) -- 2026-12-07
+- [Broadcast-2026-12-06-02](https://hong525-gh.github.io/hong525_blog/2026/12/06/broadcast-2026-12-06-02.html) -- 2026-12-06
+- [Broadcast-2026-12-06-01](https://hong525-gh.github.io/hong525_blog/2026/12/06/broadcast-2026-12-06-01.html) -- 2026-12-06
+- [Broadcast-2026-12-05-01](https://hong525-gh.github.io/hong525_blog/2026/12/05/broadcast-2026-12-05-01.html) -- 2026-12-05
+- [Broadcast-2026-12-04-01](https://hong525-gh.github.io/hong525_blog/2026/12/04/broadcast-2026-12-04-01.html) -- 2026-12-04
+- [Broadcast-2026-12-01-01](https://hong525-gh.github.io/hong525_blog/2026/12/01/broadcast-2026-12-01-01.html) -- 2026-12-01
+- [What Is the Relationship Between Language Learning and Language Exams?](https://hong525-gh.github.io/hong525_blog/2026/11/28/学习语言和语言考试的关系是什么？.html) -- 2026-11-28
+- [What's Wrong with 'Only Through the Bitterest Hardship Can You Rise Above Others'? (Continued)](https://hong525-gh.github.io/hong525_blog/2026/11/22/“吃得苦中苦，方为人上人”这句话错在哪里？（续）.html) -- 2026-11-22
+- [What's Wrong with 'Only Through the Bitterest Hardship Can You Rise Above Others'?](https://hong525-gh.github.io/hong525_blog/2026/11/21/“吃得苦中苦，方为人上人”这句话错在哪里？.html) -- 2026-11-21
+- [Everything Can Be DIY](https://hong525-gh.github.io/hong525_blog/2026/11/01/万物皆可-DIY.html) -- 2026-11-01
 
 ## 链接
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 我是怎么记账的
+title: "How I Do My Bookkeeping"
 date: 2026-05-30 15:40 +0800
 ---
 

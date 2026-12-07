@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 关于这个博客
+title: "About This Blog"
 date: 2026-06-12 05:39 +0800
 categories: pin
 ---
