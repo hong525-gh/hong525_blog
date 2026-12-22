@@ -8,12 +8,13 @@ layout: default
   <p class="post_date">
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: site.theme_config.date_format }}</time>
   </p>
+  <hr class="title-rule">
 
   <div class="entry">
     {{ content }}
   </div>
 
-  <hr>
+  <hr class="end-rule">
   <p class="post-meta">
     <a href="https://github.com/hong525-gh/hong525_blog/blob/main/{{ page.path }}" target="_blank" rel="noopener noreferrer">
       → 在 GitHub 上查看此文章的 Markdown 源文件
