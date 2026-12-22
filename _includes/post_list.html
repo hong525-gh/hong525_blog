@@ -1,4 +1,4 @@
-<!-- 文章列表组件：归档页使用，支持按分类过滤 -->
+<!-- 文章列表组件：文章页（清单）使用，支持按分类过滤，按月份分组显示 -->
 {%-if include.category-%}
   {%-assign posts = site.categories[include.category]-%}
 {%-else-%}
@@ -7,11 +7,17 @@
 
 {%- if posts.size > 0 -%}
   <ul class="post-list">
+    {%- assign last_month = "" -%}
     {%- for post in posts -%}
-        <li>
-          <span class="post-list-date">{{- post.date | date: site.theme_config.date_format -}}</span>
-          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        </li>
+      {%- assign month_key = post.date | date: "%Y-%m" -%}
+      {%- if month_key != last_month -%}
+        {%- assign last_month = month_key -%}
+        <li class="month-label">{{ post.date | date: "%Y" }} · {{ post.date | date: "%-m" }} 月</li>
+      {%- endif -%}
+      <li>
+        <span class="post-list-date">{{- post.date | date: site.theme_config.date_format -}}</span>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </li>
     {%- endfor -%}
   </ul>
 {%- endif -%}

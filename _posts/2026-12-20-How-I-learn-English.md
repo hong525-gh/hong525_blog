@@ -19,6 +19,15 @@ Sometimes, I have some thoughts that unable to express in English, then I will e
 
 It is OK not to know, but don't stay there forever. No matter what you learned from the agent, it will yours when you learned.
 
+To put my way in one line:
+
+```python
+def learn(language):
+    while not fluent(language):
+        use(language)
+    return fluency
+```
+
 About read, listen and watch in English, it is the same way to practice.
 
 When you decide to learn a language, it means you decide that  the language will be the part of your life. Thas's all.

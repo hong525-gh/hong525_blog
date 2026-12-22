@@ -1,6 +1,6 @@
 # Jekyll 站点配置
 # 架构：内容源 → 同步脚本 → _posts/ → Jekyll → GitHub Pages
-# 样式：自托管（assets/css/main.scss），参考 willmcgugan.github.io 排版
+# 样式：自托管（assets/css/main.scss），stitch-skills 设计词汇（2026-12-22 重设计）
 
 title: 知止
 description: 做对的事情，把事情做对；不做错的事情，知错即止。
