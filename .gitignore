@@ -1,7 +1,7 @@
 # 本地临时文件
 temp.md
 PROJECT_GUIDE.md
-codes.md
+codes.html
 
 # Jekyll 本地构建产物
 _site/
