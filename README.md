@@ -15,6 +15,7 @@ _做对的事情，把事情做对；不做错的事情，知错即止。_
 
 ## 最近更新
 
+- [2026 年的总结](https://hong525-gh.github.io/hong525_blog/2026/12/26/2026-年的总结.html) -- 2026-12-26
 - [How I learn English](https://hong525-gh.github.io/hong525_blog/2026/12/20/How-I-learn-English.html) -- 2026-12-20
 - [Broadcast-2026-12-15-01](https://hong525-gh.github.io/hong525_blog/2026/12/15/broadcast-2026-12-15-01.html) -- 2026-12-15
 - [just for fun](https://hong525-gh.github.io/hong525_blog/2026/12/11/just-for-fun.html) -- 2026-12-11
@@ -24,7 +25,6 @@ _做对的事情，把事情做对；不做错的事情，知错即止。_
 - [Broadcast-2026-12-05-01](https://hong525-gh.github.io/hong525_blog/2026/12/05/broadcast-2026-12-05-01.html) -- 2026-12-05
 - [Broadcast-2026-12-04-01](https://hong525-gh.github.io/hong525_blog/2026/12/04/broadcast-2026-12-04-01.html) -- 2026-12-04
 - [Broadcast-2026-12-01-01](https://hong525-gh.github.io/hong525_blog/2026/12/01/broadcast-2026-12-01-01.html) -- 2026-12-01
-- [What Is the Relationship Between Language Learning and Language Exams?](https://hong525-gh.github.io/hong525_blog/2026/11/28/学习语言和语言考试的关系是什么？.html) -- 2026-11-28
 
 ## 链接
 
