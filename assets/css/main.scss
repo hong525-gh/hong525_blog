@@ -600,6 +600,24 @@ nav a.nav-social {
 
 .entry blockquote p { margin: .4em 0; }
 
+/* 文章图片与图注（figure + figcaption） */
+.entry figure {
+  margin: 1.6em 0;
+}
+
+.entry figure img {
+  display: block;
+  margin: 0 auto;
+}
+
+.entry figcaption {
+  margin-top: 8px;
+  text-align: center;
+  color: #6a7280;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
 .post .end-rule {
   margin: 32px 0 0;
 }
